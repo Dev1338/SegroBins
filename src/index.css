@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #000000;
+  --color-accent: #3B82F6;
+  --color-success: #10B981;
+  --color-organic: #10B981;
+  --color-plastic: #3B82F6;
+  --color-metal: #FBBF24;
+  --color-general: #9CA3AF;
+  
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: var(--font-inter);
+  overflow: hidden;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
